@@ -1,0 +1,133 @@
+import type { Estabelecimento } from '@/lib/types/estabelecimentos';
+
+// Função para carregar estabelecimentos (mock de dados para demonstração)
+export async function carregarEstabelecimentos(): Promise<Estabelecimento[]> {
+  // Simulação de delay de API
+  await new Promise((resolve) => setTimeout(resolve, 500));
+
+  // Dados de exemplo - São Paulo e região
+  const estabelecimentosMock: Estabelecimento[] = [
+    {
+      id: '1',
+      nome: 'Pizzaria Bella Napoli',
+      tipo: 'pizzaria',
+      latitude: -23.5505,
+      longitude: -46.6333,
+      endereco: 'Av. Paulista, 1000',
+      telefone: '(11) 3000-0001',
+      horario: '18h - 23h',
+    },
+    {
+      id: '2',
+      nome: 'Burger House',
+      tipo: 'hamburgueria',
+      latitude: -23.5515,
+      longitude: -46.6343,
+      endereco: 'Rua Augusta, 500',
+      telefone: '(11) 3000-0002',
+      horario: '11h - 22h',
+    },
+    {
+      id: '3',
+      nome: 'Café Aroma',
+      tipo: 'cafeteria',
+      latitude: -23.5525,
+      longitude: -46.6353,
+      endereco: 'Rua Oscar Freire, 200',
+      telefone: '(11) 3000-0003',
+      horario: '7h - 19h',
+    },
+    {
+      id: '4',
+      nome: 'Farmácia Saúde',
+      tipo: 'farmacia',
+      latitude: -23.5535,
+      longitude: -46.6363,
+      endereco: 'Av. Rebouças, 1500',
+      telefone: '(11) 3000-0004',
+      horario: '24h',
+    },
+    {
+      id: '5',
+      nome: 'Pet Shop Amigo Fiel',
+      tipo: 'pet_shop',
+      latitude: -23.5545,
+      longitude: -46.6373,
+      endereco: 'Rua Haddock Lobo, 300',
+      telefone: '(11) 3000-0005',
+      horario: '9h - 18h',
+    },
+    {
+      id: '6',
+      nome: 'Supermercado Bom Preço',
+      tipo: 'supermercado',
+      latitude: -23.5555,
+      longitude: -46.6383,
+      endereco: 'Av. Dr. Arnaldo, 800',
+      telefone: '(11) 3000-0006',
+      horario: '7h - 22h',
+    },
+    {
+      id: '7',
+      nome: 'Barbearia Estilo',
+      tipo: 'barbearia',
+      latitude: -23.5565,
+      longitude: -46.6393,
+      endereco: 'Rua da Consolação, 1200',
+      telefone: '(11) 3000-0007',
+      horario: '9h - 19h',
+    },
+    {
+      id: '8',
+      nome: 'Sorveteria Gelato',
+      tipo: 'sorveteria',
+      latitude: -23.5575,
+      longitude: -46.6403,
+      endereco: 'Alameda Santos, 600',
+      telefone: '(11) 3000-0008',
+      horario: '12h - 22h',
+    },
+    {
+      id: '9',
+      nome: 'Padaria Pão Quente',
+      tipo: 'padaria',
+      latitude: -23.5585,
+      longitude: -46.6413,
+      endereco: 'Rua Estados Unidos, 400',
+      telefone: '(11) 3000-0009',
+      horario: '6h - 20h',
+    },
+    {
+      id: '10',
+      nome: 'Restaurante Sabor Brasil',
+      tipo: 'restaurante',
+      latitude: -23.5495,
+      longitude: -46.6323,
+      endereco: 'Av. Brigadeiro Faria Lima, 2000',
+      telefone: '(11) 3000-0010',
+      horario: '11h - 15h, 18h - 22h',
+    },
+    {
+      id: '11',
+      nome: 'Açaí da Praia',
+      tipo: 'acai',
+      latitude: -23.5485,
+      longitude: -46.6313,
+      endereco: 'Rua Bela Cintra, 800',
+      telefone: '(11) 3000-0011',
+      horario: '10h - 22h',
+    },
+    {
+      id: '12',
+      nome: 'Loja de Celulares TechMobile',
+      tipo: 'loja_celulares',
+      latitude: -23.5475,
+      longitude: -46.6303,
+      endereco: 'Rua 25 de Março, 100',
+      telefone: '(11) 3000-0012',
+      horario: '9h - 18h',
+    },
+  ];
+
+  return estabelecimentosMock;
+}
